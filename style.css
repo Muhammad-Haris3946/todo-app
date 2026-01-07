@@ -1,0 +1,22 @@
+body {
+  font-family: Arial, sans-serif;
+  
+}
+#Todo-list {
+  list-style: none;
+  padding: 0;
+}
+
+#Todo-list li {
+  margin-bottom: 10px;
+  display: flex;
+  gap: 10px;
+
+  
+  align-items: center;
+}
+
+.done span {
+  text-decoration: line-through;
+  color: #888;
+}
