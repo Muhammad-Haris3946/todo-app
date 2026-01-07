@@ -5,6 +5,7 @@ body {
 #Todo-list {
   list-style: none;
   padding: 0;
+  margin-bottom: 10px;
 }
 
 #Todo-list li {
@@ -18,5 +19,5 @@ body {
 
 .done span {
   text-decoration: line-through;
-  color: #888;
+  color: #782525;
 }
